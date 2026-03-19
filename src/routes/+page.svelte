@@ -7115,7 +7115,7 @@
   .cell-sym {
     font-family: var(--font-mono);
     font-weight: 700;
-    font-size: 1.3rem;
+    font-size: 1.6rem;
     line-height: 1;
     pointer-events: none;
     user-select: none;
